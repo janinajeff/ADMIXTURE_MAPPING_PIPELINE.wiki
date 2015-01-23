@@ -1,0 +1,1 @@
+Welcome to the ADMIXTURE_MAPPING_PIPELINE wiki!
